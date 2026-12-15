@@ -1,57 +1,35 @@
 <!-- GitHub Profile README | Christian Lucca -->
 
-<h1 align="center">👋 Hi, I'm Christian Lucca</h1>
+# 👋 Olá, eu sou o Chris Amaral
 
-<h3 align="center">Full Stack Developer | C# • .NET • ASP.NET Core • TypeScript • React</h3>
+**Desenvolvimento back-end · C# e .NET**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Freelance%20Projects-1f883d?style=flat-square" alt="Open to freelance projects" />
-  <img src="https://img.shields.io/badge/Remote-Worldwide-0077b5?style=flat-square" alt="Open to remote opportunities" />
-  <img src="https://komarev.com/ghpvc/?username=LuccaChris&color=blue&style=flat-square" alt="Profile views" />
-</p>
+Sou tecnólogo em Análise e Desenvolvimento de Sistemas e trabalho com suporte de TI N1. Nos meus projetos, desenvolvo APIs REST com ASP.NET Core e PostgreSQL e uso React e TypeScript no front-end.
 
-<p align="center">
-  I'm a developer from Brazil focused on <strong>C# and the .NET ecosystem</strong>, building APIs, web applications and practical solutions with modern technologies.
-  I enjoy learning by building, solving problems and improving the quality of my code.
-</p>
+[Meu portfólio](https://clla-it.com/#projetos) · [LinkedIn](https://www.linkedin.com/in/christian-amaral-3815b820b/)
 
-<p align="center">
-  🇧🇷 <a href="#-sobre-mim">Português</a> · 💼 <a href="#-what-i-can-help-with">Services</a> · 🚀 <a href="#-featured-projects">Projects</a> · 📬 <a href="#-lets-connect">Contact</a>
-</p>
+## 🚀 Projetos em destaque
 
----
-
-## 👨‍💻 About me
-
-- 🎓 **Education:** Degree in **Systems Analysis and Development** (*Análise e Desenvolvimento de Sistemas*).
-- 🛠️ **Background:** IT support, troubleshooting and technical problem-solving.
-- 💻 **Development experience:** Personal and academic projects involving REST APIs, web apps, databases and service integrations. I'm building my professional experience as a software developer.
-- 🎯 **Main focus:** C#, ASP.NET Core Web API, Entity Framework Core and PostgreSQL, with React/TypeScript for full-stack projects.
-- 🌍 **Opportunities:** Open to remote roles and **small, well-defined freelance projects**, including international collaborations.
-
-## 💼 What I can help with
-
-| Service | Examples |
+| Projeto | O que você pode ver |
 | --- | --- |
-| **C# / ASP.NET Core APIs** | REST endpoints, CRUD operations and backend features |
-| **Bug fixes and maintenance** | Debugging, small improvements and refactoring |
-| **Databases** | SQL, PostgreSQL and EF Core integrations |
-| **Front-end development** | Responsive pages and features with React, TypeScript, HTML and CSS |
-| **API integrations** | Connecting applications to third-party services and simple workflows |
+| 📅 [StudioBook](https://github.com/LuccaChris/clla-studiobook) | Sistema de agendamentos com API em .NET 10 e PostgreSQL. Evita reservas no mesmo horário e separa o acesso por salão. [Ver online](https://studiobook.clla-it.com/) |
+| 💰 [FinanceAPI](https://github.com/LuccaChris/FinanceAPI.Api) | API em C# para contas e transações, com autenticação JWT e Entity Framework Core. |
+| 🌐 **Portfólio profissional** | Site responsivo desenvolvido e entregue para uma cliente. [Ver site oficial](https://drathaynagazola.tech/) · [Ver código da demo](https://github.com/LuccaChris/portfolio-profissional) |
+| 🛒 [CLLA Store](https://github.com/LuccaChris/CLLA-Store) | Catálogo responsivo com carrinho, testes de totalização e checkout simulado. [Ver online](https://clla-store.vercel.app/) |
 
-> I focus on clearly scoped tasks and align requirements, timeline and deliverables before starting.
+## 🛠 Tecnologias
 
-## 🚀 Featured projects
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square)
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
 
-| Project | Highlights | Stack |
-| --- | --- | --- |
-| 💰 [**FinanceAPI**](https://github.com/LuccaChris/FinanceAPI.Api) | Finance-related API with separated layers, JWT authentication, accounts and transactions | C#, ASP.NET Core, EF Core, PostgreSQL |
-| 🌐 [**Portfolio-CLLA**](https://github.com/LuccaChris/Portfolio-CLLA) | Full-stack portfolio with contact form and messaging integrations | ASP.NET Core, TypeScript, Docker |
-| 📊 [**CLA-FinancesSystem**](https://github.com/LuccaChris/CLA-FinancesSystem) | Personal finance interface for tracking income and expenses | React, TypeScript, Vite |
-| 🛒 [**CLLA-Store**](https://github.com/LuccaChris/CLLA-Store) | Responsive e-commerce front-end concept | TypeScript, HTML, CSS |
-| 📅 [**CLLA StudioBook**](https://github.com/LuccaChris/clla-studiobook) | Booking/barbershop application **in development** | Next.js, Prisma, PostgreSQL |
+## 💼 Oportunidades
 
-<sub>These are portfolio and learning projects, not claims of completed paid client engagements.</sub>
+Estou aberto a vagas remotas de desenvolvimento .NET e a projetos freelance de escopo definido, como criação de APIs, integrações e manutenção de aplicações.
+
+**In English:** IT support professional from Brazil building C#/.NET APIs and web apps. Open to remote developer roles and small freelance projects.
 
 ## 🛠 Tech stack
 
@@ -94,20 +72,24 @@
 
 ---
 
-## 🇧🇷 Sobre mim
+## 👨‍💻 About me
 
-Sou **Christian Lucca**, desenvolvedor **Full Stack com foco em C# e .NET**, formado em **Análise e Desenvolvimento de Sistemas**.
+<p align="center">
+  I'm a developer from Brazil focused on <strong>C# and the .NET ecosystem</strong>, building APIs, web applications and practical solutions with modern technologies.
+  I enjoy learning by building, solving problems and improving the quality of my code.
+</p>
+## 💼 What I can help with
 
-Tenho experiência prática de desenvolvimento em **projetos pessoais e acadêmicos**, incluindo APIs, aplicações web, bancos de dados e integrações. Também tenho vivência com suporte de TI e resolução de problemas técnicos. Estou construindo minha trajetória profissional como desenvolvedor.
+| Service | Examples |
+| --- | --- |
+| **C# / ASP.NET Core APIs** | REST endpoints, CRUD operations and backend features |
+| **Bug fixes and maintenance** | Debugging, small improvements and refactoring |
+| **Databases** | SQL, PostgreSQL and EF Core integrations |
+| **Front-end development** | Responsive pages and features with React, TypeScript, HTML and CSS |
+| **API integrations** | Connecting applications to third-party services and simple workflows |
 
-**Serviços que ofereço para projetos de pequeno porte:**
-- Criação e manutenção de APIs REST em C# / ASP.NET Core
-- CRUDs, correção de bugs e melhorias em aplicações existentes
-- Integração com PostgreSQL, SQL e Entity Framework Core
-- Páginas responsivas e funcionalidades em React / TypeScript
-- Integrações com APIs externas e automações simples
+> I focus on clearly scoped tasks and align requirements, timeline and deliverables before starting.
 
-🌎 Estou aberto a **freelas e oportunidades remotas**, inclusive com clientes internacionais. Os projetos acima demonstram minha prática e meu aprendizado.
 
 ## 📬 Let's connect
 
