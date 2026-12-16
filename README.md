@@ -78,6 +78,7 @@ Estou aberto a vagas remotas de desenvolvimento .NET e a projetos freelance de e
   I'm a developer from Brazil focused on <strong>C# and the .NET ecosystem</strong>, building APIs, web applications and practical solutions with modern technologies.
   I enjoy learning by building, solving problems and improving the quality of my code.
 </p>
+
 ## 💼 What I can help with
 
 | Service | Examples |
