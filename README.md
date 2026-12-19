@@ -13,7 +13,7 @@ Sou tecnólogo em Análise e Desenvolvimento de Sistemas e trabalho com suporte 
 | Projeto | O que você pode ver |
 | --- | --- |
 | 📅 [StudioBook](https://github.com/LuccaChris/clla-studiobook) | Sistema de agendamentos com API em .NET 10 e PostgreSQL. Evita reservas no mesmo horário e separa o acesso por salão. [Ver online](https://studiobook.clla-it.com/) |
-| 💰 [FinanceAPI](https://github.com/LuccaChris/FinanceAPI.Api) | API em C# para contas e transações, com autenticação JWT e Entity Framework Core. |
+| 💰 [FinanceAPI](https://github.com/LuccaChris/FinanceAPI-Portfolio) | API em C# para contas e transações, com autenticação JWT e Entity Framework Core. |
 | 🌐 **Portfólio profissional** | Site responsivo desenvolvido e entregue para uma cliente. [Ver site oficial](https://drathaynagazola.tech/) · [Ver código da demo](https://github.com/LuccaChris/portfolio-profissional) |
 | 🛒 [CLLA Store](https://github.com/LuccaChris/CLLA-Store) | Catálogo responsivo com carrinho, testes de totalização e checkout simulado. [Ver online](https://clla-store.vercel.app/) |
 
